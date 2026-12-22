@@ -1,0 +1,53 @@
+Pause GTAO 3.1 • Windows 10 et 11 x64
+
+Français
+--------
+Quitte la version précédente, puis ouvre Pause GTAO.exe. Utilise Options
+ou un clic droit sur la fenêtre ou sur l’icône de notification.
+
+Langue → Français ou English change la langue immédiatement. La langue des
+boîtes de dialogue système, notamment le sélecteur de fichiers, dépend de Windows.
+
+Rétablir les paramètres par défaut… demande confirmation. Annuler ne modifie
+rien. Rétablir réactive le français et la détection automatique du jeu.
+Suspendre retrouve Ctrl + Maj + F9 et Reprendre retrouve Ctrl + Maj + F10.
+Réduire masque la fenêtre dans la zone de notification et la croix quitte
+l’application. Réinitialiser ne reprend pas une partie en pause.
+
+Les raccourcis sont globaux tant que le jeu est détecté. Tu peux choisir
+une touche seule. Pour limiter les commandes à une seule installation,
+choisis Exécutable du jeu → Parcourir, puis GTA5.exe ou GTA5_Enhanced.exe.
+La fermeture normale tente de reprendre une pause demandée par l’application.
+Privilégie le mode Histoire hors ligne. Évite les pauses pendant une sauvegarde.
+
+Au premier lancement, les réglages de la 3.0 sont repris sans modifier
+son fichier. La 3.1 enregistre ses changements dans
+%LOCALAPPDATA%\Pause GTAO\options-v31.txt.
+
+Compilation depuis les sources avec Compiler.cmd, Visual Studio Build Tools
+MSVC x64 et le SDK Windows 10 ou 11.
+
+English
+-------
+Exit the previous version and run Pause GTAO.exe. Open Options or right-click
+the window or the notification area icon. Select Langue → English.
+The change takes effect immediately and is saved. System dialogs such as
+the file picker use your Windows language.
+
+Restore default settings… asks for confirmation. Cancel leaves everything
+unchanged. Restore switches back to French and automatic game detection.
+Suspend uses Ctrl + Shift + F9 and Resume uses Ctrl + Shift + F10.
+Minimize sends the window to the notification area. Close exits the app.
+Resetting settings does not resume a suspended game.
+
+Shortcuts are global while a game is detected. Single keys are supported.
+To limit actions to one installation, select Game executable → Browse
+and choose GTA5.exe or GTA5_Enhanced.exe. Exiting normally attempts to
+resume a game suspended by the app. Use offline Story Mode and avoid
+pausing during a save.
+
+The app reads your previous settings on first use and saves changes to
+%LOCALAPPDATA%\Pause GTAO\options-v31.txt without changing the 3.0 file.
+
+To build from source, run Compiler.cmd with Visual Studio Build Tools
+for MSVC x64 and the Windows 10 or 11 SDK installed.
